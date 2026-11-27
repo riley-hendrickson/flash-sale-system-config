@@ -3,3 +3,7 @@ services:
     url: http://inventory-service:8080
   payment-service:
     url: http://payment-service:8082
+logging:
+  structured:
+    format:
+      console: ecs
